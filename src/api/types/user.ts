@@ -10,6 +10,7 @@ export enum Club {
   D_ALPHA = 'D_ALPHA',
   AIM = 'AIM',
   KPSC = 'KPSC',
+  IGE_MOIM = 'IGE_MOIM',
 }
 // ======================================== Enum ========================================
 

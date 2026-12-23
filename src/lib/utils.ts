@@ -35,6 +35,8 @@ export function clubName(club: string) {
       return 'Do-Um';
     case Club.FOSCAR:
       return 'FOSCAR';
+    case Club.IGE_MOIM:
+      return '이게모임';
   }
 }
 
